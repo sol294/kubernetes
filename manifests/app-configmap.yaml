@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: brief-config
+  namespace: brief-clients-saf
+data:
+  MYSQL_DB: clients
+  MYSQL_DATABASE: clients
+  MYSQL_HOST: mysql
+  MYSQL_PORT: "3306"
+  ROOT_PATH: /brief-clients-saf
